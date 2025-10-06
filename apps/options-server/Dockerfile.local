@@ -1,0 +1,11 @@
+FROM node:20.13-alpine AS deps
+RUN apk add --no-cache libc6-compat
+WORKDIR /tradevision
+COPY ./.nest .
+RUN yarn install --frozen-lockfile --production
+
+FROM node:20.13-alpine
+WORKDIR /tradevision
+COPY --from=deps /tradevision/node_modules ./node_modules
+COPY --from=deps /tradevision/main.js ./main.js
+CMD ["node", "main.js"]

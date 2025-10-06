@@ -1,0 +1,16 @@
+xgboost-cpu==2.1.1
+numpy==1.26.4
+pandas==2.2.2
+pandas-ta==0.3.14b0
+polygon-api-client==1.14.2
+scikit-learn==1.5.1
+joblib==1.4.2
+firebase-admin==6.5.0
+yfinance==0.2.41
+google-cloud-storage==2.18.0
+psycopg2-binary==2.9.9
+apscheduler==3.10.4
+pytz==2024.1
+python-dotenv==1.0.1
+hmmlearn==0.3.2
+vectorbt==0.26.2

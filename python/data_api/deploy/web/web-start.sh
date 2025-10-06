@@ -1,0 +1,2 @@
+#!/bin/sh
+uvicorn src.main:app --host 0.0.0.0 --port "$PORT" --log-config=log_conf.yaml --lifespan on

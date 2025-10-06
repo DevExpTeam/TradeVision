@@ -1,0 +1,1 @@
+worker: python -m src.version.v3.cron --test_run

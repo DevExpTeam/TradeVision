@@ -1,0 +1,8 @@
+module.exports = {
+    printWidth: 120,
+    singleQuote: true,
+    tabWidth: 4,
+    useTabs: false,
+    trailingComma: 'none',
+    semi: true
+};

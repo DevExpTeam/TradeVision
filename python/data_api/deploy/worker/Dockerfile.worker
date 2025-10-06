@@ -1,0 +1,40 @@
+FROM python:3.11.7-slim
+
+ENV POETRY_VERSION=1.7.1 \
+    POETRY_HOME="/opt/poetry" \
+    POETRY_NO_INTERACTION=1
+
+# Install system dependencies
+RUN apt-get update && \
+    apt-get install --no-install-recommends -y \
+    curl \
+    build-essential \
+    && rm -rf /var/lib/apt/lists/*
+
+# Install Poetry
+RUN curl -sSL https://install.python-poetry.org | python3 -
+
+# Add Poetry to the PATH
+ENV PATH="${POETRY_HOME}/bin:${PATH}"
+ENV PATH="/app/.venv/bin:${PATH}"
+
+# Create a non-root user
+RUN useradd -m -s /bin/bash nonrootuser
+
+# Set working directory
+WORKDIR /app
+
+COPY poetry.lock pyproject.toml ./
+RUN chown -R nonrootuser:nonrootuser /app && \
+    su nonrootuser -c "poetry config virtualenvs.in-project true && poetry install --no-root --without dev"
+
+COPY ./src src
+COPY deploy/worker/worker-start.sh worker-start.sh
+RUN chmod +x worker-start.sh
+
+RUN chown -R nonrootuser:nonrootuser /app
+USER nonrootuser
+
+RUN . /app/.venv/bin/activate
+# add new user
+CMD ["./worker-start.sh"]

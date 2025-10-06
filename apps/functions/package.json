@@ -1,0 +1,30 @@
+{
+    "name": "functions",
+    "scripts": {
+        "build": "tsc",
+        "build:watch": "tsc --watch",
+        "serve": "npm run build && firebase emulators:start --only functions",
+        "shell": "npm run build && firebase functions:shell",
+        "start": "npm run shell",
+        "deploy:prod": "tsc && firebase deploy --only functions --project prod",
+        "deploy:local": "tsc && firebase deploy --only functions --project local",
+        "deploy:sandbox": "tsc && firebase deploy --only functions --project sandbox",
+        "deploy:staging": "tsc && firebase deploy --only functions --project staging",
+        "emulators": "tsc && firebase emulators:start",
+        "logs": "firebase functions:log"
+    },
+    "engines": {
+        "node": "18"
+    },
+    "main": "dist/index.js",
+    "dependencies": {
+        "axios": "^1.7.2",
+        "firebase-admin": "^12.2.0",
+        "firebase-functions": "^5.0.1",
+        "yarn": "^1.22.22"
+    },
+    "devDependencies": {
+        "typescript": "^5.5.3"
+    },
+    "private": true
+}

@@ -1,0 +1,31 @@
+{
+    "name": "options-server",
+    "$schema": "../../node_modules/nx/schemas/project-schema.json",
+    "sourceRoot": "apps/options-server/src",
+    "projectType": "application",
+    "tags": [],
+    "targets": {
+        "serve": {
+            "executor": "@nx/js:node",
+            "defaultConfiguration": "development",
+            "options": {
+                "buildTarget": "options-server:build"
+            },
+            "configurations": {
+                "development": {
+                    "buildTarget": "options-server:build:development"
+                },
+                "production": {
+                    "buildTarget": "options-server:build:production"
+                }
+            }
+        },
+        "run-script": {
+            "executor": "nx:run-commands",
+            "options": {
+                "cwd": "apps/options-server",
+                "command": "ts-node -r tsconfig-paths/register scripts/{args.name}.ts {args.params}"
+            }
+        }
+    }
+}

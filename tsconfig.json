@@ -1,0 +1,38 @@
+{
+    "compilerOptions": {
+        "target": "ESNext",
+        "lib": ["DOM", "DOM.Iterable", "ESNext"],
+        "module": "ESNext",
+        "skipLibCheck": true,
+        "moduleResolution": "Node",
+        "resolveJsonModule": true,
+        "isolatedModules": true,
+        "noEmit": true,
+        "jsx": "react-jsx",
+        "strict": true,
+        "noUnusedLocals": true,
+        "noUnusedParameters": true,
+        "noFallthroughCasesInSwitch": true,
+        "forceConsistentCasingInFileNames": true,
+        "importHelpers": true,
+        "strictNullChecks": false,
+        "allowSyntheticDefaultImports": true,
+        "esModuleInterop": true,
+        "baseUrl": "./",
+        "experimentalDecorators": true,
+        "strictPropertyInitialization": false,
+        "paths": {
+            "@optionswatch/client/*": ["apps/client/src/*"],
+            "@optionswatch/common": ["libs/common/src/index.ts"],
+            "@optionswatch/entities": ["libs/entities/src/index.ts"],
+            "@optionswatch/shared": ["libs/shared/src/index.ts"],
+            "@optionswatch/utils": ["libs/utils/src/index.ts"]
+        },
+        "rootDir": ".",
+        "sourceMap": true,
+        "declaration": false,
+        "emitDecoratorMetadata": true,
+        "skipDefaultLibCheck": true
+    },
+    "exclude": ["node_modules", "tmp"]
+}

@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+		<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<url>
+	<loc>https://www.tradevision.io/</loc>
+	<lastmod>2024-08-26T18:56:31+01:00</lastmod>
+	<priority>0.4</priority>
+</url>
+<url>
+	<loc>https://www.tradevision.io/blog/</loc>
+	<lastmod>2024-08-26T18:56:45+01:00</lastmod>
+	<priority>0.8</priority>
+</url>
+<url>
+	<loc>https://www.tradevision.io/blog/everything-you-need-to-know-on-how-to-build-trendsai-a-comprehensive-guide/</loc>
+	<lastmod>2024-08-26T18:56:46+01:00</lastmod>
+	<priority>0.6</priority>
+</url>
+<url>
+	<loc>https://www.tradevision.io/blog/category/trendsai/</loc>
+	<lastmod>2024-08-26T18:56:46+01:00</lastmod>
+	<priority>0.4</priority>
+</url>
+<url>
+	<loc>https://www.tradevision.io/login/</loc>
+	<lastmod>2024-08-26T18:56:52+01:00</lastmod>
+	<priority>0.8</priority>
+</url>
+<url>
+	<loc>https://www.tradevision.io/sign-up/</loc>
+	<lastmod>2024-08-26T18:56:53+01:00</lastmod>
+	<priority>0.8</priority>
+</url>
+<url>
+	<loc>https://www.tradevision.io/terms-of-service/</loc>
+	<lastmod>2024-08-26T18:56:53+01:00</lastmod>
+	<priority>0.8</priority>
+</url>
+<url>
+	<loc>https://www.tradevision.io/privacy-policy/</loc>
+	<lastmod>2024-08-26T18:56:53+01:00</lastmod>
+	<priority>0.8</priority>
+</url>
+</urlset>

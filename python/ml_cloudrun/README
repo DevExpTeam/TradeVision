@@ -1,0 +1,71 @@
+# Breakout Cloud Cron Job
+
+This job is designed to run on Google Cloud Run Jobs and handle periodic breakout pattern detection.
+
+## Local Setup
+
+1. Clone the repository
+2. Create a virtual environment:   ```bash
+   python -m venv venv
+   source venv/bin/activate  # On Windows: venv\Scripts\activate   ```
+3. Install dependencies:   ```bash
+   pip install -r requirements.txt   ```
+4. Copy `.env.example` to `.env` and fill in the required values:   ```bash
+   cp .env.example .env   ```
+
+## Environment Variables
+
+See `.env.example` for required environment variables.
+
+## Local Development
+
+Run the service locally:
+
+```bash
+python main.py
+```
+
+## Build Locally
+
+```bash
+docker build --platform linux/amd64 --build-arg ENV_LOCAL=true -t ml_cloudrun:latest .
+docker run --platform linux/amd64 -it ml_cloudrun:latest /bin/bash
+docker run --platform linux/amd64 ml_cloudrun:latest
+```
+## Deployment to Google Cloud Run Jobs
+
+1. Install Google Cloud SDK
+2. Authenticate with Google Cloud:
+   ```bash
+   gcloud auth login
+   ```
+3. Set your project ID:
+   ```bash
+   gcloud config set project optionswatch-379202
+   ```
+4. Build and deploy:
+   ```bash
+   gcloud auth configure-docker us-central1-docker.pkg.dev
+   docker build --platform linux/amd64 -t ml_cloudrun_prod:latest .
+   docker tag ml_cloudrun_prod:latest us-central1-docker.pkg.dev/optionswatch-379202/cloud-run-source-deploy/ml_cloudrun_prod:latest
+   docker push us-central1-docker.pkg.dev/optionswatch-379202/cloud-run-source-deploy/ml_cloudrun_prod:latest   
+   ```
+
+## Setting up the Cloud Scheduler
+
+To run the job on a schedule:
+
+```bash
+gcloud scheduler jobs create http breakout-schedule \
+  --schedule="0 */4 * * *" \  # Runs every 4 hours
+  --location=us-central1 \
+  --uri="https://REGION-run.googleapis.com/apis/run.googleapis.com/v1/namespaces/PROJECT_ID/jobs/breakout-job:run" \
+  --http-method POST \
+  --oauth-service-account-email=YOUR_SERVICE_ACCOUNT@YOUR_PROJECT.iam.gserviceaccount.com
+```
+
+## Monitoring and Logging
+
+- View job execution history in Google Cloud Console under Cloud Run Jobs
+- Logs are automatically sent to Google Cloud Logging
+- Set up alerts for job failures in Cloud Monitoring

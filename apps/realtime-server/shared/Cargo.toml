@@ -1,0 +1,12 @@
+[package]
+name = "shared"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+serde = { version = "1.0.217", features = ["derive"] }
+futures-util = "0.3.31"
+tokio-tungstenite = { version = "0.26.2", features = ["native-tls"] }
+tokio = { version = "1.18.2", features = ["rt-multi-thread", "macros"] }
+chrono = "0.4.40"
+chrono-tz = "0.10.3"

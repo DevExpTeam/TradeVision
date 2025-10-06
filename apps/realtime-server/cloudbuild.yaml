@@ -1,0 +1,73 @@
+steps:
+    # Build the application image
+    - name: 'gcr.io/cloud-builders/docker'
+      entrypoint: 'bash'
+      args:
+          - '-c'
+          - |
+              if [ "$_BUILD_DISTRIBUTOR" = "true" ]; then
+                  docker build \
+                  -t gcr.io/$PROJECT_ID/${_DISTRIBUTOR_SERVICE_NAME}:latest -f Dockerfile.distributor . && \
+                  docker push gcr.io/$PROJECT_ID/${_DISTRIBUTOR_SERVICE_NAME}:latest
+              fi
+
+          # Build the application image
+    - name: 'gcr.io/cloud-builders/docker'
+      entrypoint: 'bash'
+      args:
+          - '-c'
+          - |
+              if [ "$_BUILD_WORKER" = "true" ]; then
+                  docker build \
+                  -t gcr.io/$PROJECT_ID/${_WORKER_SERVICE_NAME}:latest -f Dockerfile.worker . && \
+                  docker push gcr.io/$PROJECT_ID/${_WORKER_SERVICE_NAME}:latest
+              fi
+
+    # Deploy to cloud run US (STOCKS)
+    - name: 'gcr.io/cloud-builders/gcloud'
+      entrypoint: 'bash'
+      args:
+          - '-c'
+          - |
+              if [ "$_DEPLOY_STOCKS_DISTRIBUTOR" = "true" ]; then
+                  gcloud run deploy ${_DISTRIBUTOR_SERVICE_NAME}-stocks \
+                  --image gcr.io/$PROJECT_ID/${_DISTRIBUTOR_SERVICE_NAME}:latest \
+                  --region us-central1 --platform managed \
+                  --allow-unauthenticated
+              fi
+
+      # Deploy to cloud run US (INDICES)
+    - name: 'gcr.io/cloud-builders/gcloud'
+      entrypoint: 'bash'
+      args:
+          - '-c'
+          - |
+              if [ "$_DEPLOY_INDICES_DISTRIBUTOR" = "true" ]; then
+                  gcloud run deploy ${_DISTRIBUTOR_SERVICE_NAME}-indices \
+                  --image gcr.io/$PROJECT_ID/${_DISTRIBUTOR_SERVICE_NAME}:latest \
+                  --region us-central1 --platform managed \
+                  --allow-unauthenticated
+              fi
+
+    # Deploy to cloud run US
+    - name: 'gcr.io/cloud-builders/gcloud'
+      entrypoint: 'bash'
+      args:
+          - '-c'
+          - |
+              if [ "$_BUILD_WORKER" = "true" ]; then
+                  gcloud run deploy ${_WORKER_SERVICE_NAME} \
+                  --image gcr.io/$PROJECT_ID/${_WORKER_SERVICE_NAME}:latest \
+                  --region us-central1 --platform managed \
+                  --allow-unauthenticated
+              fi
+
+timeout: 800s
+
+substitutions:
+    _DISTRIBUTOR_SERVICE_NAME: tradevision-realtime-distributor
+    _WORKER_SERVICE_NAME: tradevision-realtime-worker
+    _BUILD_DISTRIBUTOR: 'true'
+    _BUILD_WORKER: 'true'
+    _DEPLOY_STOCKS_DISTRIBUTOR: 'true'
+    _DEPLOY_INDICES_DISTRIBUTOR: 'true'

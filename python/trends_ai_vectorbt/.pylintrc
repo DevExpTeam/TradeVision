@@ -1,0 +1,16 @@
+[MASTER]
+ignore=CVS
+ignore-patterns=
+persistent=yes
+load-plugins=
+jobs=1
+unsafe-load-any-extension=no
+extension-pkg-whitelist=
+init-hook='import sys; import os; sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), "src")))'
+
+[MESSAGES CONTROL]
+confidence=
+disable=C0111,R0902,W0718,W0719,R0903,C0103,R0913,R0801,R0914,R1735
+
+[FORMAT]
+max-line-length=120

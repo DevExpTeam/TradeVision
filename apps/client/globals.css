@@ -1,0 +1,231 @@
+@import 'tailwindcss';
+@import './tailwindcss-animate.css';
+
+@custom-variant light (&:where([data-theme=light], [data-theme=light] *));
+@custom-variant dark (&:where([data-theme=dark], [data-theme=dark] *));
+
+body {
+    font-family: var(--font-sans);
+    font-size: '16px';
+    line-height: '20px';
+    font-weight: '400px';
+    letter-spacing: 0px;
+    background-color: var(--color-gray-800);
+    color: white;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+.intercom-lightweight-app-launcher,
+.intercom-dfosxs,
+.launcher-minimize-icon {
+    bottom: 12px !important;
+    right: 12px !important;
+}
+
+iframe[name='intercom-notifications-frame'] {
+    bottom: 50px !important;
+}
+
+@media (max-width: 600) {
+    .intercom-lightweight-app-launcher,
+    .intercom-dfosxs {
+        bottom: 72px !important;
+    }
+    iframe[name='intercom-notifications-frame'] {
+        bottom: 124px !important;
+    }
+}
+
+@theme {
+    --font-sans: Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif,
+        Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol;
+
+    --color-*: initial;
+    /* Reset all colors */
+
+    --color-black: #000;
+    --color-white: #fff;
+
+    --color-gray-950: #111112;
+    --color-gray-900: #15171b;
+    --color-gray-800: #1d1f25;
+    --color-gray-700: #2b2e37;
+    /* separators */
+    --color-gray-600: #3c3e48;
+    --color-gray-500: #6c6e78;
+    --color-gray-400: #aaadb7;
+
+    --color-orange-400: #ffa726;
+    --color-purple-400: #ce93d8;
+    --color-yellow-400: #ffee58;
+    --color-brown-400: #8d6e63;
+    --color-amber-400: #ffecb3;
+    --color-green-400: #4caf50;
+    --color-teal-400: #26a699;
+
+    --color-branding-blue: #1363ff;
+    --color-branding-blue-light: #92b7ff;
+    --color-branding-purple: #764aff;
+
+    --color-positive: #1eb668;
+    --color-negative: #ff2a2a;
+    --color-warning-orange: #ff8f03;
+
+    --font-rethink-sans: Rethink Sans;
+    --font-rethink-serif: Rethink Sans, sans-serif;
+
+    /* New HOMEPAGE colors */
+
+    --color-palette-black: #070b10;
+    --color-palette-white: #ffffff;
+
+    --color-palette-gray-100: #d9dce8;
+    --color-palette-gray-200: #c3c6d3;
+    --color-palette-gray-300: #b0b6c3;
+    --color-palette-gray-400: #aaadb7;
+    --color-palette-gray-500: #696a71;
+    --color-palette-gray-600: #292a30;
+    --color-palette-gray-700: #1b1c22;
+    --color-palette-gray-800: #111217;
+
+    --color-lemon: #bceb13;
+    --color-lemon-muted: #96b443;
+
+    --color-palette-blue-100: #e7f4ff;
+    --color-palette-blue-200: #519cd7;
+    --color-palette-blue-300: #4a83af;
+    --color-palette-blue-400: #1b84ff;
+    --color-palette-blue-500: #0871EC;
+    --color-palette-blue-800: #0f2231;
+
+    --color-palette-green-100: #e7fff5;
+    --color-palette-green-400: #01bf73;
+    --color-palette-green-500: #038752;
+    --color-palette-green-600: #045338;
+    --color-palette-green-800: #1f2623;
+    --color-palette-green-900: #061d1a;
+
+    --color-palette-red-100: #ffe7ec;
+    --color-palette-red-400: #e42855;
+    --color-palette-red-500: #b51d41;
+    --color-palette-red-600: #5f172c;
+    --color-palette-red-800: #302024;
+    --color-palette-red-900: #1d0e17;
+
+    --color-palette-orange-500: #ffb054;
+    --color-palette-orange-600: #452500;
+
+    /* Technical Indicators */
+    --color-palette-indicator-ma-20: #6091C9;
+    --color-palette-indicator-ma-50: #D0C566;
+    --color-palette-indicator-ma-150: #C15FD0;
+    --color-palette-indicator-ma-200: #D38C6A;
+    
+    --color-palette-indicator-rsi-15: #C06341;
+    --color-palette-indicator-mrsi: #6368C7;
+    --color-palette-indicator-breakout: #7EC858;
+    --color-palette-indicator-trend: #7EC858;
+    --color-palette-indicator-trend-negative: #C85858;
+    --color-palette-indicator-bb-20: #C8892E;
+
+    --breakpoint-mobile: 835px;
+    --desktopTabbarWidth: 56px;
+
+    --animate-collapsible-down: collapsible-down 250ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;
+    @keyframes collapsible-down {
+        from {
+            height: 0;
+        }
+        to {
+            height: var(--radix-collapsible-content-height);
+        }
+    }
+
+    --animate-collapsible-up: collapsible-up 250ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;
+    @keyframes collapsible-up {
+        from {
+            height: var(--radix-collapsible-content-height);
+        }
+        to {
+            height: 0;
+        }
+    }
+}
+
+@layer base {
+    svg {
+        display: inline-block;
+    }
+}
+
+/* body {
+    background-color: var(--color-palette-black);
+    color: var(--color-palette-white);
+}
+
+[data-theme='light'] body {
+    background-color: var(--color-palette-white);
+    color: var(--color-palette-black);
+} */
+
+::-webkit-scrollbar {
+    width: 12px;
+    height: 12px;
+    border-top-right-radius: 14px;
+    border-bottom-right-radius: 14px;
+    background: inherit;
+    transition: all 0.15s ease-in;
+}
+
+::-webkit-scrollbar-corner {
+    background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+    transition: all 0.15s ease-in;
+    background: #292b32;
+    border-radius: 14px;
+    cursor: pointer;
+    background-clip: padding-box;
+    border: 4px solid transparent;
+}
+
+@utility animate-spin-75 {
+    animation: spin 0.75s linear infinite;
+}
+
+@utility animate-spin-120 {
+    animation: spin 1.2s linear infinite;
+    animation-fill-mode: forwards;
+}
+
+@utility hover-transition {
+    transition: all 0.15s ease-in;
+}
+
+@utility text-2xs {
+    font-size: 0.6875rem;
+    line-height: 1.1rem;
+}
+
+@utility v-flex {
+    display: flex;
+    flex-direction: column;
+}
+
+@utility text-price-group {
+    @apply group-data-[direction=up]:text-positive group-data-[direction=down]:text-negative;
+}
+
+@utility text-price {
+    @apply data-[direction=up]:text-positive data-[direction=down]:text-negative;
+}
+
+@utility bg-price-group {
+    @apply group-data-[direction=up]:bg-positive group-data-[direction=down]:bg-negative;
+}
+
+@utility bg-price {
+    @apply data-[direction=up]:bg-positive data-[direction=down]:bg-negative;
+}

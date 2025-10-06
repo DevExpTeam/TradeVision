@@ -1,0 +1,904 @@
+{
+    "score": [
+        {
+            "time": {
+                "year": 2024,
+                "month": 4,
+                "day": 18
+            },
+            "score": 1
+        },
+        {
+            "time": {
+                "year": 2024,
+                "month": 4,
+                "day": 19
+            },
+            "score": 0
+        },
+        {
+            "time": {
+                "year": 2024,
+                "month": 4,
+                "day": 22
+            },
+            "score": 0
+        },
+        {
+            "time": {
+                "year": 2024,
+                "month": 4,
+                "day": 23
+            },
+            "score": 0
+        },
+        {
+            "time": {
+                "year": 2024,
+                "month": 4,
+                "day": 24
+            },
+            "score": 2
+        },
+        {
+            "time": {
+                "year": 2024,
+                "month": 4,
+                "day": 25
+            },
+            "score": 4
+        },
+        {
+            "time": {
+                "year": 2024,
+                "month": 4,
+                "day": 26
+            },
+            "score": 4
+        },
+        {
+            "time": {
+                "year": 2024,
+                "month": 4,
+                "day": 29
+            },
+            "score": 7
+        },
+        {
+            "time": {
+                "year": 2024,
+                "month": 4,
+                "day": 30
+            },
+            "score": 5
+        },
+        {
+            "time": {
+                "year": 2024,
+                "month": 5,
+                "day": 1
+            },
+            "score": 1
+        }
+    ],
+    "band1": [
+        {
+            "time": {
+                "year": 2024,
+                "month": 4,
+                "day": 18
+            },
+            "value": 0
+        },
+        {
+            "time": {
+                "year": 2024,
+                "month": 4,
+                "day": 19
+            },
+            "value": 0
+        },
+        {
+            "time": {
+                "year": 2024,
+                "month": 4,
+                "day": 22
+            },
+            "value": 0
+        },
+        {
+            "time": {
+                "year": 2024,
+                "month": 4,
+                "day": 23
+            },
+            "value": 0
+        },
+        {
+            "time": {
+                "year": 2024,
+                "month": 4,
+                "day": 24
+            },
+            "value": 0
+        },
+        {
+            "time": {
+                "year": 2024,
+                "month": 4,
+                "day": 25
+            },
+            "value": 0
+        },
+        {
+            "time": {
+                "year": 2024,
+                "month": 4,
+                "day": 26
+            },
+            "value": 0
+        },
+        {
+            "time": {
+                "year": 2024,
+                "month": 4,
+                "day": 29
+            },
+            "value": 0
+        },
+        {
+            "time": {
+                "year": 2024,
+                "month": 4,
+                "day": 30
+            },
+            "value": 0
+        },
+        {
+            "time": {
+                "year": 2024,
+                "month": 5,
+                "day": 1
+            },
+            "value": 0
+        }
+    ],
+    "band2": [
+        {
+            "time": {
+                "year": 2024,
+                "month": 4,
+                "day": 18
+            },
+            "value": 0
+        },
+        {
+            "time": {
+                "year": 2024,
+                "month": 4,
+                "day": 19
+            },
+            "value": 0
+        },
+        {
+            "time": {
+                "year": 2024,
+                "month": 4,
+                "day": 22
+            },
+            "value": 0
+        },
+        {
+            "time": {
+                "year": 2024,
+                "month": 4,
+                "day": 23
+            },
+            "value": 0
+        },
+        {
+            "time": {
+                "year": 2024,
+                "month": 4,
+                "day": 24
+            },
+            "value": 1
+        },
+        {
+            "time": {
+                "year": 2024,
+                "month": 4,
+                "day": 25
+            },
+            "value": 1
+        },
+        {
+            "time": {
+                "year": 2024,
+                "month": 4,
+                "day": 26
+            },
+            "value": 1
+        },
+        {
+            "time": {
+                "year": 2024,
+                "month": 4,
+                "day": 29
+            },
+            "value": 1
+        },
+        {
+            "time": {
+                "year": 2024,
+                "month": 4,
+                "day": 30
+            },
+            "value": 0
+        },
+        {
+            "time": {
+                "year": 2024,
+                "month": 5,
+                "day": 1
+            },
+            "value": 0
+        }
+    ],
+    "band3": [
+        {
+            "time": {
+                "year": 2024,
+                "month": 4,
+                "day": 18
+            },
+            "value": 1
+        },
+        {
+            "time": {
+                "year": 2024,
+                "month": 4,
+                "day": 19
+            },
+            "value": 0
+        },
+        {
+            "time": {
+                "year": 2024,
+                "month": 4,
+                "day": 22
+            },
+            "value": 0
+        },
+        {
+            "time": {
+                "year": 2024,
+                "month": 4,
+                "day": 23
+            },
+            "value": 0
+        },
+        {
+            "time": {
+                "year": 2024,
+                "month": 4,
+                "day": 24
+            },
+            "value": 1
+        },
+        {
+            "time": {
+                "year": 2024,
+                "month": 4,
+                "day": 25
+            },
+            "value": 1
+        },
+        {
+            "time": {
+                "year": 2024,
+                "month": 4,
+                "day": 26
+            },
+            "value": 1
+        },
+        {
+            "time": {
+                "year": 2024,
+                "month": 4,
+                "day": 29
+            },
+            "value": 1
+        },
+        {
+            "time": {
+                "year": 2024,
+                "month": 4,
+                "day": 30
+            },
+            "value": 1
+        },
+        {
+            "time": {
+                "year": 2024,
+                "month": 5,
+                "day": 1
+            },
+            "value": 1
+        }
+    ],
+    "band4": [
+        {
+            "time": {
+                "year": 2024,
+                "month": 4,
+                "day": 18
+            },
+            "value": 0
+        },
+        {
+            "time": {
+                "year": 2024,
+                "month": 4,
+                "day": 19
+            },
+            "value": 0
+        },
+        {
+            "time": {
+                "year": 2024,
+                "month": 4,
+                "day": 22
+            },
+            "value": 0
+        },
+        {
+            "time": {
+                "year": 2024,
+                "month": 4,
+                "day": 23
+            },
+            "value": 0
+        },
+        {
+            "time": {
+                "year": 2024,
+                "month": 4,
+                "day": 24
+            },
+            "value": 0
+        },
+        {
+            "time": {
+                "year": 2024,
+                "month": 4,
+                "day": 25
+            },
+            "value": 1
+        },
+        {
+            "time": {
+                "year": 2024,
+                "month": 4,
+                "day": 26
+            },
+            "value": 1
+        },
+        {
+            "time": {
+                "year": 2024,
+                "month": 4,
+                "day": 29
+            },
+            "value": 1
+        },
+        {
+            "time": {
+                "year": 2024,
+                "month": 4,
+                "day": 30
+            },
+            "value": 0
+        },
+        {
+            "time": {
+                "year": 2024,
+                "month": 5,
+                "day": 1
+            },
+            "value": 0
+        }
+    ],
+    "band5": [
+        {
+            "time": {
+                "year": 2024,
+                "month": 4,
+                "day": 18
+            },
+            "value": 0
+        },
+        {
+            "time": {
+                "year": 2024,
+                "month": 4,
+                "day": 19
+            },
+            "value": 0
+        },
+        {
+            "time": {
+                "year": 2024,
+                "month": 4,
+                "day": 22
+            },
+            "value": 0
+        },
+        {
+            "time": {
+                "year": 2024,
+                "month": 4,
+                "day": 23
+            },
+            "value": 0
+        },
+        {
+            "time": {
+                "year": 2024,
+                "month": 4,
+                "day": 24
+            },
+            "value": 0
+        },
+        {
+            "time": {
+                "year": 2024,
+                "month": 4,
+                "day": 25
+            },
+            "value": 0
+        },
+        {
+            "time": {
+                "year": 2024,
+                "month": 4,
+                "day": 26
+            },
+            "value": 0
+        },
+        {
+            "time": {
+                "year": 2024,
+                "month": 4,
+                "day": 29
+            },
+            "value": 1
+        },
+        {
+            "time": {
+                "year": 2024,
+                "month": 4,
+                "day": 30
+            },
+            "value": 1
+        },
+        {
+            "time": {
+                "year": 2024,
+                "month": 5,
+                "day": 1
+            },
+            "value": 0
+        }
+    ],
+    "band6": [
+        {
+            "time": {
+                "year": 2024,
+                "month": 4,
+                "day": 18
+            },
+            "value": 0
+        },
+        {
+            "time": {
+                "year": 2024,
+                "month": 4,
+                "day": 19
+            },
+            "value": 0
+        },
+        {
+            "time": {
+                "year": 2024,
+                "month": 4,
+                "day": 22
+            },
+            "value": 0
+        },
+        {
+            "time": {
+                "year": 2024,
+                "month": 4,
+                "day": 23
+            },
+            "value": 0
+        },
+        {
+            "time": {
+                "year": 2024,
+                "month": 4,
+                "day": 24
+            },
+            "value": 0
+        },
+        {
+            "time": {
+                "year": 2024,
+                "month": 4,
+                "day": 25
+            },
+            "value": 0
+        },
+        {
+            "time": {
+                "year": 2024,
+                "month": 4,
+                "day": 26
+            },
+            "value": 0
+        },
+        {
+            "time": {
+                "year": 2024,
+                "month": 4,
+                "day": 29
+            },
+            "value": 1
+        },
+        {
+            "time": {
+                "year": 2024,
+                "month": 4,
+                "day": 30
+            },
+            "value": 1
+        },
+        {
+            "time": {
+                "year": 2024,
+                "month": 5,
+                "day": 1
+            },
+            "value": 0
+        }
+    ],
+    "band7": [
+        {
+            "time": {
+                "year": 2024,
+                "month": 4,
+                "day": 18
+            },
+            "value": 0
+        },
+        {
+            "time": {
+                "year": 2024,
+                "month": 4,
+                "day": 19
+            },
+            "value": 0
+        },
+        {
+            "time": {
+                "year": 2024,
+                "month": 4,
+                "day": 22
+            },
+            "value": 0
+        },
+        {
+            "time": {
+                "year": 2024,
+                "month": 4,
+                "day": 23
+            },
+            "value": 0
+        },
+        {
+            "time": {
+                "year": 2024,
+                "month": 4,
+                "day": 24
+            },
+            "value": 0
+        },
+        {
+            "time": {
+                "year": 2024,
+                "month": 4,
+                "day": 25
+            },
+            "value": 1
+        },
+        {
+            "time": {
+                "year": 2024,
+                "month": 4,
+                "day": 26
+            },
+            "value": 1
+        },
+        {
+            "time": {
+                "year": 2024,
+                "month": 4,
+                "day": 29
+            },
+            "value": 1
+        },
+        {
+            "time": {
+                "year": 2024,
+                "month": 4,
+                "day": 30
+            },
+            "value": 1
+        },
+        {
+            "time": {
+                "year": 2024,
+                "month": 5,
+                "day": 1
+            },
+            "value": 0
+        }
+    ],
+    "band8": [
+        {
+            "time": {
+                "year": 2024,
+                "month": 4,
+                "day": 18
+            },
+            "value": 0
+        },
+        {
+            "time": {
+                "year": 2024,
+                "month": 4,
+                "day": 19
+            },
+            "value": 0
+        },
+        {
+            "time": {
+                "year": 2024,
+                "month": 4,
+                "day": 22
+            },
+            "value": 0
+        },
+        {
+            "time": {
+                "year": 2024,
+                "month": 4,
+                "day": 23
+            },
+            "value": 0
+        },
+        {
+            "time": {
+                "year": 2024,
+                "month": 4,
+                "day": 24
+            },
+            "value": 0
+        },
+        {
+            "time": {
+                "year": 2024,
+                "month": 4,
+                "day": 25
+            },
+            "value": 0
+        },
+        {
+            "time": {
+                "year": 2024,
+                "month": 4,
+                "day": 26
+            },
+            "value": 0
+        },
+        {
+            "time": {
+                "year": 2024,
+                "month": 4,
+                "day": 29
+            },
+            "value": 0
+        },
+        {
+            "time": {
+                "year": 2024,
+                "month": 4,
+                "day": 30
+            },
+            "value": 0
+        },
+        {
+            "time": {
+                "year": 2024,
+                "month": 5,
+                "day": 1
+            },
+            "value": 0
+        }
+    ],
+    "band9": [
+        {
+            "time": {
+                "year": 2024,
+                "month": 4,
+                "day": 18
+            },
+            "value": 0
+        },
+        {
+            "time": {
+                "year": 2024,
+                "month": 4,
+                "day": 19
+            },
+            "value": 0
+        },
+        {
+            "time": {
+                "year": 2024,
+                "month": 4,
+                "day": 22
+            },
+            "value": 0
+        },
+        {
+            "time": {
+                "year": 2024,
+                "month": 4,
+                "day": 23
+            },
+            "value": 0
+        },
+        {
+            "time": {
+                "year": 2024,
+                "month": 4,
+                "day": 24
+            },
+            "value": 0
+        },
+        {
+            "time": {
+                "year": 2024,
+                "month": 4,
+                "day": 25
+            },
+            "value": 0
+        },
+        {
+            "time": {
+                "year": 2024,
+                "month": 4,
+                "day": 26
+            },
+            "value": 0
+        },
+        {
+            "time": {
+                "year": 2024,
+                "month": 4,
+                "day": 29
+            },
+            "value": 1
+        },
+        {
+            "time": {
+                "year": 2024,
+                "month": 4,
+                "day": 30
+            },
+            "value": 1
+        },
+        {
+            "time": {
+                "year": 2024,
+                "month": 5,
+                "day": 1
+            },
+            "value": 0
+        }
+    ],
+    "band10": [
+        {
+            "time": {
+                "year": 2024,
+                "month": 4,
+                "day": 18
+            },
+            "value": 0
+        },
+        {
+            "time": {
+                "year": 2024,
+                "month": 4,
+                "day": 19
+            },
+            "value": 0
+        },
+        {
+            "time": {
+                "year": 2024,
+                "month": 4,
+                "day": 22
+            },
+            "value": 0
+        },
+        {
+            "time": {
+                "year": 2024,
+                "month": 4,
+                "day": 23
+            },
+            "value": 0
+        },
+        {
+            "time": {
+                "year": 2024,
+                "month": 4,
+                "day": 24
+            },
+            "value": 0
+        },
+        {
+            "time": {
+                "year": 2024,
+                "month": 4,
+                "day": 25
+            },
+            "value": 0
+        },
+        {
+            "time": {
+                "year": 2024,
+                "month": 4,
+                "day": 26
+            },
+            "value": 0
+        },
+        {
+            "time": {
+                "year": 2024,
+                "month": 4,
+                "day": 29
+            },
+            "value": 0
+        },
+        {
+            "time": {
+                "year": 2024,
+                "month": 4,
+                "day": 30
+            },
+            "value": 0
+        },
+        {
+            "time": {
+                "year": 2024,
+                "month": 5,
+                "day": 1
+            },
+            "value": 0
+        }
+    ]
+}

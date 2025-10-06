@@ -1,0 +1,9 @@
+services:
+    app:
+        image: backtest-playground
+        build:
+            dockerfile: Dockerfile
+        ports:
+            - ${PORT}:${PORT}
+        volumes:
+            - ./app:/app

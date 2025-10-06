@@ -1,0 +1,48 @@
+﻿
+
+Run Date,Action,Symbol,Description,Type,Exchange Quantity,Exchange Currency,Quantity,Currency,Price,Exchange Rate,Commission,Fees,Accrued Interest,Amount,Cash Balance,Settlement Date
+ 11/29/2024," DIVIDEND RECEIVED STARBUCKS CORP COM USD0.001 (SBUX) (Cash)", SBUX," STARBUCKS CORP COM USD0.001",Cash,0,,0.000,USD,,0,,,,128.1,9547.96,
+ 11/29/2024," REINVESTMENT CASH (315994103) (Cash)", 315994103," CASH",Cash,0,,10.47,USD,1,0,,,,-10.47,9419.86,
+ 11/29/2024," INTEREST EARNED CASH (315994103) (Cash)", 315994103," CASH",Cash,0,,0.000,USD,,0,,,,10.47,9419.86,
+ 11/25/2024," YOU BOUGHT NVIDIA CORPORATION COM (NVDA) (Cash)", NVDA," NVIDIA CORPORATION COM",Cash,0,,3,USD,137.68,0,,,,-413.04,9409.39,11/26/2024
+ 11/19/2024," YOU BOUGHT PALANTIR TECHNOLOGIES INC CL A (PLTR) (Cash)", PLTR," PALANTIR TECHNOLOGIES INC CL A",Cash,0,,10,USD,60.95,0,,,,-609.5,9822.43,11/20/2024
+ 11/18/2024," YOU SOLD 3M CO (MMM) (Cash)", MMM," 3M CO",Cash,0,,-50,USD,130.1,0,,0.19,,6504.81,10431.93,11/19/2024
+ 11/15/2024," DIVIDEND RECEIVED ABBVIE INC COM USD0.01 (ABBV) (Cash)", ABBV," ABBVIE INC COM USD0.01",Cash,0,,0.000,USD,,0,,,,155,3927.12,
+ 11/15/2024," DIVIDEND RECEIVED ABBOTT LABORATORIES (ABT) (Cash)", ABT," ABBOTT LABORATORIES",Cash,0,,0.000,USD,,0,,,,110,3772.12,
+ 11/14/2024," REINVESTMENT APPLE INC (AAPL) (Cash)", AAPL," APPLE INC",Cash,0,,0.447,USD,224.72,0,,,,-100.38,3662.12,
+ 11/14/2024," DIVIDEND RECEIVED APPLE INC (AAPL) (Cash)", AAPL," APPLE INC",Cash,0,,0.000,USD,,0,,,,100.38,3762.50,
+ 11/08/2024," YOU SOLD TRIP COM GROUP LTD SPON ADS EACH REP... (TCOM) (Cash)", TCOM," TRIP COM GROUP LTD SPON ADS EACH REP 1 ",Cash,0,,-1,USD,65.61,0,,,,65.62,3662.12,11/12/2024
+ 11/08/2024," YOU SOLD TRIP COM GROUP LTD SPON ADS EACH REP... (TCOM) (Cash)", TCOM," TRIP COM GROUP LTD SPON ADS EACH REP 1 ",Cash,0,,-5,USD,65.56,0,,,,327.78,3596.50,11/12/2024
+ 11/08/2024," YOU SOLD TRIP COM GROUP LTD SPON ADS EACH REP... (TCOM) (Cash)", TCOM," TRIP COM GROUP LTD SPON ADS EACH REP 1 ",Cash,0,,-14,USD,65.65,0,,0.03,,919.07,3268.72,11/12/2024
+ 11/08/2024," TRANSFERRED TO VS 676-180501-1 (Cash)",  ," No Description",Cash,0,,0.000,USD,,0,,,,-1000,2349.65,
+ 11/07/2024," DIVIDEND RECEIVED ISHARES TR 20+ YEAR TR BD (TLTW) (Cash)", TLTW," ISHARES TR 20+ YEAR TR BD",Cash,0,,0.000,USD,,0,,,,76.69,3349.65,
+ 11/05/2024," YOU SOLD 24310HS0FX PALANTIR TECHNOLOGIES INC CL A (PLTR) (Cash)", PLTR," PALANTIR TECHNOLOGIES INC CL A",Cash,0,,-50,USD,50.89,0,,0.08,,2544.42,3272.96,11/06/2024
+ 11/04/2024," YOU BOUGHT TRIP COM GROUP LTD SPON ADS EACH REP... (TCOM) (Cash)", TCOM," TRIP COM GROUP LTD SPON ADS EACH REP 1 ",Cash,0,,20,USD,68.25,0,,,,-1365,728.54,11/05/2024
+ 10/31/2024," REINVESTMENT CASH (315994103) (Cash)", 315994103," CASH",Cash,0,,2.59,USD,1,0,,,,-2.59,2093.54,
+ 10/31/2024," INTEREST EARNED CASH (315994103) (Cash)", 315994103," CASH",Cash,0,,0.000,USD,,0,,,,2.59,2093.54,
+ 10/31/2024," YOU BOUGHT NVIDIA CORPORATION COM (NVDA) (Cash)", NVDA," NVIDIA CORPORATION COM",Cash,0,,5,USD,132.45,0,,,,-662.25,2090.95,11/01/2024
+ 10/31/2024," TRANSFERRED FROM VS 676-180501-1 (Cash)",  ," No Description",Cash,0,,0.000,USD,,0,,,,2000,2753.20,
+ 10/24/2024," YOU BOUGHT NVIDIA CORPORATION COM (NVDA) (Cash)", NVDA," NVIDIA CORPORATION COM",Cash,0,,10,USD,139.6,0,,,,-1396,753.20,10/25/2024
+ 10/24/2024," TRANSFERRED FROM VS 676-180501-1 (Cash)",  ," No Description",Cash,0,,0.000,USD,,0,,,,2000,2149.20,
+ 10/23/2024," YOU BOUGHT MCDONALD S CORP (MCD) (Cash)", MCD," MCDONALD S CORP",Cash,0,,4,USD,297.8,0,,,,-1191.2,149.20,10/24/2024
+ 10/11/2024," YOU BOUGHT JFROG LTD ILS0.01 (FROG) (Cash)", FROG," JFROG LTD ILS0.01",Cash,0,,20,USD,31.1,0,,,,-622,1340.40,10/15/2024
+ 10/11/2024," TRANSFERRED FROM VS 676-180501-1 (Cash)",  ," No Description",Cash,0,,0.000,USD,,0,,,,1000,1962.40,
+ 10/07/2024," DIVIDEND RECEIVED MERCK &CO. INC COM (MRK) (Cash)", MRK," MERCK &CO. INC COM",Cash,0,,0.000,USD,,0,,,,77,962.40,
+ 10/07/2024," DIVIDEND RECEIVED ISHARES TR 20+ YEAR TR BD (TLTW) (Cash)", TLTW," ISHARES TR 20+ YEAR TR BD",Cash,0,,0.000,USD,,0,,,,63.09,885.40,
+ 10/07/2024," YOU BOUGHT SUPER MICRO COMPUTER INC COM NEW (SMCI) (Cash)", SMCI," SUPER MICRO COMPUTER INC COM NEW",Cash,0,,5,USD,46.95,0,,,,-234.75,822.31,10/08/2024
+ 10/03/2024," REINVESTMENT NVIDIA CORPORATION COM (NVDA) (Cash)", NVDA," NVIDIA CORPORATION COM",Cash,0,,0.006,USD,118.06,0,,,,-0.7,1057.06,
+ 10/03/2024," DIVIDEND RECEIVED NVIDIA CORPORATION COM (NVDA) (Cash)", NVDA," NVIDIA CORPORATION COM",Cash,0,,0.000,USD,,0,,,,0.7,1057.76,
+
+
+
+"The data and information in this spreadsheet is provided to you solely for your use and is not for distribution. The spreadsheet is provided for"
+"informational purposes only, and is not intended to provide advice, nor should it be construed as an offer to sell, a solicitation of an offer to buy or a"
+"recommendation for any security or insurance product by Fidelity or any third party. Data and information shown is based on information known to Fidelity as of the date it was"
+"exported and is subject to change. It should not be used in place of your account statements or trade confirmations and is not intended for tax reporting"
+"purposes. For more information on the data included in this spreadsheet, including any limitations thereof, go to Fidelity.com."
+
+"Brokerage services are provided by Fidelity Brokerage Services LLC (FBS), 900 Salem Street, Smithfield, RI 02917. Custody and other services provided by National"
+"Financial Services LLC (NFS). Both are Fidelity Investment companies and members SIPC, NYSE. Insurance products at Fidelity are distributed by"
+"Fidelity Insurance Agency, Inc., and, for certain products, by Fidelity Brokerage Services, Member NYSE, SIPC."
+
+Date downloaded 12/02/2024 11:08 am

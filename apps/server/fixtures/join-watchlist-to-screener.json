@@ -1,0 +1,23 @@
+[
+    {
+        "watchlist_id": "67e1c5e2-41b1-4f70-9b99-eb18e35c81b1",
+        "screener_id": "AAPL",
+        "name": "Apple Inc.",
+        "order": 1,
+        "notes": "Apple is cool"
+    },
+    {
+        "watchlist_id": "67e1c5e2-41b1-4f70-9b99-eb18e35c81b1",
+        "screener_id": "FSLR",
+        "name": "FSLR",
+        "order": 2,
+        "notes": null
+    },
+    {
+        "watchlist_id": "67e1c5e2-41b1-4f70-9b99-eb18e35c81b1",
+        "screener_id": "ADBE",
+        "name": "Adobe Inc.",
+        "order": 3,
+        "notes": null
+    }
+]

@@ -1,0 +1,25 @@
+## Run locally 
+```bash
+yarn dev:options-server
+```
+
+## Build docker image and Deploy to Google CloudRun
+- Make sure you are at the root of the repo not in the `options-server` directory
+```bash
+gcloud auth configure-docker us-central1-docker.pkg.dev
+
+docker build --platform linux/amd64 -f apps/options-server/Dockerfile -t options-server:latest .
+
+docker tag options-server:latest us-central1-docker.pkg.dev/optionswatch-379202/gcf-artifacts/options-server:latest
+
+docker push us-central1-docker.pkg.dev/optionswatch-379202/gcf-artifacts/options-server:latest
+```
+
+## Deploy to Google CloudRun
+```bash
+gcloud run deploy options-server \
+  --image us-central1-docker.pkg.dev/optionswatch-379202/gcf-artifacts/options-server:latest \
+  --region us-central1 \
+  --platform managed \
+  --no-allow-unauthenticated
+```

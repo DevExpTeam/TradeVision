@@ -1,0 +1,12 @@
+[
+    {
+        "user_id": "aa62d6d3-6f4d-41e0-9c27-2a94c4223f57",
+        "watchlist_id": "74959d7f-1568-4f0d-a25e-2e83694861d9",
+        "permission": "Read"
+    },
+    {
+        "user_id": "aa62d6d3-6f4d-41e0-9c27-2a94c4223f57",
+        "watchlist_id": "22e31f1f-6d7b-4ad5-b214-97f6b81b0ba0",
+        "permission": "Write"
+    }
+]

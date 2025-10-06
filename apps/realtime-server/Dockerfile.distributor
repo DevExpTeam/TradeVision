@@ -1,0 +1,13 @@
+FROM rust:1.85.1 AS builder
+
+WORKDIR /app
+COPY ./distributor ./distributor
+COPY ./shared ./shared
+
+WORKDIR /app/distributor
+RUN cargo build --release
+
+FROM gcr.io/distroless/cc
+COPY --from=builder /app/distributor/target/release/distributor /
+EXPOSE 8080
+CMD [ "./distributor" ]

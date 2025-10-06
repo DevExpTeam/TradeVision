@@ -1,0 +1,9 @@
+<svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <circle opacity="0.05" cx="20" cy="20" r="20" fill="url(#paint0_angular_8366_32487)"/>
+    <defs>
+        <radialGradient id="paint0_angular_8366_32487" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(18.2622 16.7348) rotate(-173.167) scale(28.8133 29.7996)">
+            <stop stop-color="#8246FF"/>
+            <stop offset="0.769885" stop-color="#1363FF"/>
+        </radialGradient>
+    </defs>
+</svg>

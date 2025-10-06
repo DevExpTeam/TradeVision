@@ -1,0 +1,9 @@
+```bash
+git remote add trends-ai https://git.heroku.com/trends-ai.git
+git subtree push --prefix python/trends_ai trends-ai main
+
+# Force push
+git subtree split --prefix=python/trends_ai -b temp_branch
+git push -f trends-ai temp_branch:main
+git branch -D temp_branch
+```

@@ -1,0 +1,15 @@
+{
+    "short_name": "Tradevision",
+    "name": "Tradevision",
+    "display": "standalone",
+    "id": "/",
+    "start_url": "/",
+    "icons": [
+        {
+            "src": "apple-touch-icon.png",
+            "sizes": "57x57",
+            "type": "image/png",
+            "purpose": "any"
+        }
+    ]
+}

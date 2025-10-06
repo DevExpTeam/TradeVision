@@ -1,0 +1,41 @@
+[tool.poetry]
+name = "data-api"
+version = "0.1.0"
+description = ""
+authors = ["Jeffrey Tang <jeffrey.tang09@gmail.com>"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "~3.11"
+pydantic = "^2.5.3"
+python-dotenv = "^1.0.1"
+fastapi = "^0.109.0"
+uvicorn = "^0.27.0"
+requests = "^2.31.0"
+pytz = "2023.3"
+redis = "^5.0.1"
+pyyaml = "^6.0.1"
+polygon-api-client = "^1.13.4"
+websocket-client = "^1.7.0"
+wsaccel = "^0.6.6"
+numpy = "^1.26.4"
+scipy = "^1.12.0"
+pyfeng = "^0.2.6"
+pandas = "^2.2.0"
+rq = "^1.15.1"
+apscheduler = "^3.10.4"
+supervisor = "^4.2.5"
+psycopg2-binary = "^2.9.9"
+
+
+[tool.poetry.group.dev.dependencies]
+black = "^24.1.1"
+mypy = "^1.8.0"
+pytest = "^8.0.0"
+flake8 = "^7.0.0"
+types-pytz = "^2023.3.1.1"
+ipython = "^8.21.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"

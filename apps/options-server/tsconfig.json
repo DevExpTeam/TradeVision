@@ -1,0 +1,29 @@
+{
+    "extends": "../../tsconfig.json",
+    "files": [],
+    "include": [],
+    "references": [
+        {
+            "path": "./tsconfig.app.json"
+        },
+        {
+            "path": "./tsconfig.spec.json"
+        }
+    ],
+    "compilerOptions": {
+        "resolveJsonModule": true,
+        "esModuleInterop": true,
+        "outDir": "../../dist/out-tsc",
+        "module": "commonjs",
+        "types": ["node"],
+        "emitDecoratorMetadata": true,
+        "target": "es2021",
+        "noEmit": false,
+        "strictNullChecks": false,
+        "noPropertyAccessFromIndexSignature": false,
+        "noImplicitAny": false,
+        "noImplicitReturns": false,
+        "noUnusedLocals": false,
+        "noUnusedParameters": false,
+    }
+}

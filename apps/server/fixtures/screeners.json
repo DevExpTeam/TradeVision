@@ -1,0 +1,22 @@
+[
+    {
+        "symbol": "AAPL",
+        "watchlist_item_type": "Stock"
+    },
+    {
+        "symbol": "FSLR",
+        "watchlist_item_type": "Stock"
+    },
+    {
+        "symbol": "DG",
+        "watchlist_item_type": "Stock"
+    },
+    {
+        "symbol": "ADBE",
+        "watchlist_item_type": "Stock"
+    },
+    {
+        "symbol": "LEN",
+        "watchlist_item_type": "Stock"
+    }
+]

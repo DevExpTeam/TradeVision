@@ -1,0 +1,8 @@
+# Add files here to ignore them from prettier formatting
+/dist
+/node_modules
+/coverage
+/.nx/cache
+/apps/server/src/db/migrations
+/apps/server/src/db/seeds
+yarn.lock

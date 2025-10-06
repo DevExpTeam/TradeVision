@@ -1,0 +1,10 @@
+<svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_5211_14873)">
+<path d="M0 13V3H10.508C10.6875 3 10.7761 3.21806 10.6476 3.34327L6.01376 7.85673C5.93316 7.93524 5.93316 8.06476 6.01376 8.14327L10.6476 12.6567C10.7761 12.7819 10.6875 13 10.508 13H0Z" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+</g>
+<defs>
+<clipPath id="clip0_5211_14873">
+<rect width="16" height="16" fill="white"/>
+</clipPath>
+</defs>
+</svg>

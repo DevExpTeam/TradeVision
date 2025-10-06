@@ -1,0 +1,9 @@
+.idea
+.mypy_cache
+__pycache__
+env
+*.zip
+.env
+venv
+.ipynb_checkpoints
+img/

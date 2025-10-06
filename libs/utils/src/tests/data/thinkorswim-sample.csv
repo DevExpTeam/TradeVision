@@ -1,0 +1,67 @@
+Account Statement for *****705SCHW (Individual) since 4/14/24 through 4/18/24
+
+Cash Balance
+DATE,TIME,TYPE,REF #,DESCRIPTION,Misc Fees,Commissions & Fees,AMOUNT,BALANCE
+4/14/24,22:00:00,BAL,,Cash balance at the start of business day 15.04 CST,,,,"3,291.19"
+4/15/24,22:00:00,BAL,,Cash balance at the start of business day 16.04 CST,,,,"3,291.19"
+4/16/24,07:20:45,TRD,1000405450006,BOT +1 VERTICAL IWM 100 17 MAY 24 205/215 CALL @1.31 CBOE,-0.02,-1.30,-131.00,"3,158.87"
+4/16/24,22:00:00,BAL,,Cash balance at the start of business day 17.04 CST,,,,"3,158.87"
+4/17/24,22:00:00,BAL,,Cash balance at the start of business day 18.04 CST,,,,"3,158.87"
+4/18/24,06:51:47,TRD,1000411721839,BOT +1 SPY 100 (Weeklys) 24 MAY 24 496 PUT @7.05 CBOE,-0.01,-0.65,-705.00,"2,453.21"
+4/18/24,07:30:19,TRD,1000412934667,SOLD -1 SPY 100 (Weeklys) 24 MAY 24 496 PUT @6.56 CBOE,-0.02,-0.65,656.00,"3,108.54"
+4/18/24,22:00:00,BAL,,Cash balance at the start of business day 19.04 CST,,,,"3,158.87"
+4/19/24,09:56:23,TRD,1000418109024,SOLD -2 VERTICAL SPY 100 (Weeklys) 24 MAY 24 485/480 PUT @1.07 CBOE,-0.06,-2.60,214.00,"3,370.21"
+,,,,TOTAL,($0.11),($5.20),$34.00,"$3,370.21"
+
+Futures Statements
+Trade Date,Exec Date,Exec Time,Type,Ref #,Description,Misc Fees,Commissions & Fees,Amount,Balance
+
+Forex Statements
+,Date,Time,Type,Ref #,Description,Commissions & Fees,Amount,Amount(USD),Balance
+
+ 
+Total Cash **************
+
+
+Account Order History
+Notes,,Time Placed,Spread,Side,Qty,Pos Effect,Symbol,Exp,Strike,Type,PRICE,,TIF,Status
+,,4/19/24 09:56:23,VERTICAL,SELL,-2,TO OPEN,SPY,24 MAY 24,485,PUT,1.07,LMT,DAY,FILLED
+,,,,BUY,+2,TO OPEN,SPY,24 MAY 24,480,PUT,CREDIT,,,
+,,4/18/24 07:30:19,SINGLE,SELL,-1,TO CLOSE,SPY,24 MAY 24,496,PUT,~,MKT,DAY,FILLED
+,,4/18/24 06:51:36,SINGLE,BUY,+1,TO OPEN,SPY,24 MAY 24,496,PUT,7.05,LMT,DAY,FILLED
+,,,RE #1000411721811,,,,,,,,,,,
+,,4/18/24 06:50:20,SINGLE,BUY,+1,TO OPEN,SPY,24 MAY 24,496,PUT,7.00,LMT,DAY,CANCELED
+,,4/18/24 06:35:34,SINGLE,BUY,+1,TO OPEN,SPY,24 MAY 24,496,PUT,7.12,LMT,DAY,CANCELED
+,,4/16/24 07:20:43,VERTICAL,BUY,+1,TO CLOSE,IWM,17 MAY 24,205,CALL,1.31,LMT,DAY,FILLED
+,,,,SELL,-1,TO CLOSE,IWM,17 MAY 24,215,CALL,DEBIT,,,
+
+Account Trade History
+,Exec Time,Spread,Side,Qty,Pos Effect,Symbol,Exp,Strike,Type,Price,Net Price,Order Type
+,4/19/24 09:56:23,VERTICAL,SELL,-2,TO OPEN,SPY,24 MAY 24,485,PUT,5.28,1.07,LMT
+,,,BUY,+2,TO OPEN,SPY,24 MAY 24,480,PUT,4.21,CREDIT,
+,4/18/24 07:30:19,SINGLE,SELL,-1,TO CLOSE,SPY,24 MAY 24,496,PUT,6.56,6.56,MKT
+,4/18/24 06:51:47,SINGLE,BUY,+1,TO OPEN,SPY,24 MAY 24,496,PUT,7.05,7.05,LMT
+,4/16/24 07:20:45,VERTICAL,BUY,+1,TO CLOSE,IWM,17 MAY 24,205,CALL,1.60,1.31,LMT
+,,,SELL,-1,TO CLOSE,IWM,17 MAY 24,215,CALL,.29,DEBIT,
+
+Options
+Symbol,Option Code,Exp,Strike,Type,Qty,Trade Price,Close Price,Close Value
+SPY,SPY240524P480,24 MAY 24,480,PUT,+2,.00,4.565,$913.00
+SPY,SPY240524P485,24 MAY 24,485,PUT,-2,.00,5.725,"($1,145.00)"
+,OVERALL TOTALS,,,,,,,($232.00)
+
+Profits and Losses
+Symbol,Description,P/L Open,P/L %,P/L Day,P/L YTD,P/L Diff,Margin Req,Close Value
+AMZN,Amazon.com Inc,$0.00,0.00%,$0.00,$13.00,$0.00,$0.00,$0.00
+IWM,ISHARES RUSSELL 2000 ETF,$0.00,0.00%,$0.00,$144.00,$34.00,$0.00,$0.00
+SPY,SPDR S&P 500 ETF,($232.00),0.00%,($232.00),($51.00),($67.00),"$1,000.00",($232.00)
+WFC,WELLS FARGO & CO,$0.00,0.00%,$0.00,$11.00,$0.00,$0.00,$0.00
+,OVERALL TOTALS,($232.00),0.00%,($232.00),$117.00,($33.00),"$1,000.00",($232.00)
+
+Account Summary
+Net Liquidating Value,**************
+Stock Buying Power,**************
+Option Buying Power,**************
+Equity Commissions & Fees YTD,**************
+Futures Commissions & Fees YTD,**************
+Total Commissions & Fees YTD,**************

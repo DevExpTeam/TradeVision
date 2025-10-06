@@ -1,0 +1,138 @@
+name: CanBeMerged
+
+on: [pull_request]
+
+jobs:
+    lint:
+        runs-on: ubuntu-latest
+        steps:
+            - uses: actions/checkout@v3
+            - name: Set up Node.js
+              uses: actions/setup-node@v4
+              with:
+                  node-version: 20.13.0
+
+            - name: Install Dependencies
+              run: |
+                set -e
+                MAX_RETRIES=3
+                RETRY_COUNT=0
+                SUCCESS=0
+                while [ $RETRY_COUNT -lt $MAX_RETRIES ]; do
+                  yarn install --frozen-lockfile && SUCCESS=1 && break || RETRY_COUNT=$((RETRY_COUNT+1))
+                  echo "Retrying yarn install... Attempt #$RETRY_COUNT"
+                  sleep 5
+                done
+                if [ $SUCCESS -ne 1 ]; then
+                  echo "yarn install failed after $MAX_RETRIES attempts."
+                  exit 1
+                fi
+            - name: Lint with ESLint
+              run: yarn lint:all
+    tests:
+        runs-on: ubuntu-latest
+        services:
+            postgres:
+                image: postgres:14
+                env:
+                    POSTGRES_DB: postgres
+                    POSTGRES_USER: postgres
+                    POSTGRES_PASSWORD: postgres
+                ports:
+                    - '5432:5432'
+                options: >-
+                    --health-cmd pg_isready
+                    --health-interval 10s
+                    --health-timeout 5s
+                    --health-retries 5
+            redis:
+                image: redis:7
+                ports:
+                    - '6379:6379'
+                options: >-
+                    --health-cmd "redis-cli ping"
+                    --health-interval 10s
+                    --health-timeout 5s
+                    --health-retries 5
+        steps:
+            - uses: actions/checkout@v4
+            - name: Set up Node.js
+              uses: actions/setup-node@v4
+              with:
+                  node-version: 20.13.0
+
+            - name: Install dependencies
+              run: |
+                set -e
+                MAX_RETRIES=3
+                RETRY_COUNT=0
+                SUCCESS=0
+                while [ $RETRY_COUNT -lt $MAX_RETRIES ]; do
+                  yarn install --frozen-lockfile && SUCCESS=1 && break || RETRY_COUNT=$((RETRY_COUNT+1))
+                  echo "Retrying yarn install... Attempt #$RETRY_COUNT"
+                  sleep 5
+                done
+                if [ $SUCCESS -ne 1 ]; then
+                  echo "yarn install failed after $MAX_RETRIES attempts."
+                  exit 1
+                fi
+
+            - name: Decode environment file
+              run: echo ${{ secrets.TEST_ENV }} | base64 -d > apps/server/.env
+
+            - name: Run migrations for database
+              env:
+                  TEST_DATABASE_URL: postgres://postgres:postgres@localhost:5432/postgres
+                  REDIS_URL: redis://127.0.0.1:6379
+              run: |
+                  yarn db:setup:test
+
+            - name: Run tests
+              env:
+                  TEST_DATABASE_URL: postgres://postgres:postgres@localhost:5432/postgres
+                  REDIS_URL: redis://127.0.0.1:6379
+              run: |
+                  yarn test:server
+                  yarn test:scheduler
+
+    build:
+        runs-on: ubuntu-latest
+        steps:
+            - uses: actions/checkout@v3
+            - name: Set up Node.js
+              uses: actions/setup-node@v4
+              with:
+                  node-version: 20.13.0
+            - name: Install Dependencies
+              run: |
+                set -e
+                MAX_RETRIES=3
+                RETRY_COUNT=0
+                SUCCESS=0
+                while [ $RETRY_COUNT -lt $MAX_RETRIES ]; do
+                  yarn install --frozen-lockfile && SUCCESS=1 && break || RETRY_COUNT=$((RETRY_COUNT+1))
+                  echo "Retrying yarn install... Attempt #$RETRY_COUNT"
+                  sleep 5
+                done
+                if [ $SUCCESS -ne 1 ]; then
+                  echo "yarn install failed after $MAX_RETRIES attempts."
+                  exit 1
+                fi
+            - name: Touch client env file
+              run: |
+                  touch apps/client/.env.local
+                  echo "NEXT_PUBLIC_SERVICE_BASE_URL=https://optionswatch-node.herokuapp.com" >> apps/client/.env.local
+                  echo "SERVICE_BASE_URL=https://optionswatch-node.herokuapp.com" >> apps/client/.env.local
+                  echo "NEXT_PUBLIC_DATA_API_BASE_URL=https://optionswatch-data-api-ca6b5df60d75.herokuapp.com" >> apps/client/.env.local
+                  echo "DATA_API_BASE_URL=https://optionswatch-data-api-ca6b5df60d75.herokuapp.com" >> apps/client/.env.local
+                  echo "NEXT_PUBLIC_FIREBASE_API_KEY=${{ secrets.FIREBASE_API_KEY }}" >> apps/client/.env.local
+                  echo "NEXT_PUBLIC_FIREBASE_AUTH_DOMAIN=${{ secrets.FIREBASE_AUTH_DOMAIN }}" >> apps/client/.env.local
+                  echo "NEXT_PUBLIC_FIREBASE_PROJECT_ID=${{ secrets.FIREBASE_PROJECT_ID }}" >> apps/client/.env.local
+                  echo "NEXT_PUBLIC_FIREBASE_STORAGE_BUCKET=${{ secrets.FIREBASE_STORAGE_BUCKET }}" >> apps/client/.env.local
+                  echo "NEXT_PUBLIC_FIREBASE_MESSAGING_SENDER_ID=${{ secrets.FIREBASE_MESSAGING_SENDER_ID }}" >> apps/client/.env.local
+                  echo "NEXT_PUBLIC_FIREBASE_APP_ID=${{ secrets.FIREBASE_APP_ID }}" >> apps/client/.env.local
+            - name: Touch server env file
+              run: |
+                  touch apps/server/.env.local
+            - name: Try build app
+              run: yarn build:all

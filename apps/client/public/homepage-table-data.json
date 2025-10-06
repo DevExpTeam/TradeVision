@@ -1,0 +1,115 @@
+[
+    {
+        "Symbol": "META",
+        "Name": "Meta Platforms Inc",
+        "Market Cap": "1280.4B",
+        "Start Date": "2022-01-03",
+        "End Date": "2024-09-10",
+        "TrendsAI Returns": "+175.28%",
+        "Buy & Hold Returns": "+49.82%",
+        "Difference": "+125.46%",
+        "TrendsAI Sharpe": 1.8
+    },
+    {
+        "Symbol": "TSLA",
+        "Name": "Tesla Inc",
+        "Market Cap": "689.7B",
+        "Start Date": "2022-01-03",
+        "End Date": "2024-09-10",
+        "TrendsAI Returns": "+81.41%",
+        "Buy & Hold Returns": "-44.10%",
+        "Difference": "+125.51%",
+        "TrendsAI Sharpe": 1.6
+    },
+    {
+        "Symbol": "AAPL",
+        "Name": "Apple Inc",
+        "Market Cap": "3387.5B",
+        "Start Date": "2022-01-03",
+        "End Date": "2024-09-10",
+        "TrendsAI Returns": "+49.22%",
+        "Buy & Hold Returns": "+23.19%",
+        "Difference": "+26.03%",
+        "TrendsAI Sharpe": 1.44
+    },
+    {
+        "Symbol": "MSFT",
+        "Name": "Microsoft Corp",
+        "Market Cap": "3015.4B",
+        "Start Date": "2022-01-03",
+        "End Date": "2024-09-10",
+        "TrendsAI Returns": "+32.54%",
+        "Buy & Hold Returns": "+26.11%",
+        "Difference": "+6.43%",
+        "TrendsAI Sharpe": 0.89
+    },
+    {
+        "Symbol": "DIS",
+        "Name": "Walt Disney Company",
+        "Market Cap": "161.0B",
+        "Start Date": "2022-01-03",
+        "End Date": "2024-09-10",
+        "TrendsAI Returns": "+27.14%",
+        "Buy & Hold Returns": "-43.14%",
+        "Difference": "+70.28%",
+        "TrendsAI Sharpe": 0.98
+    },
+    {
+        "Symbol": "NVDA",
+        "Name": "Nvidia Corp",
+        "Market Cap": "2619.0B",
+        "Start Date": "2022-01-03",
+        "End Date": "2024-09-10",
+        "TrendsAI Returns": "+274.26%",
+        "Buy & Hold Returns": "+256.80%",
+        "Difference": "+17.46%",
+        "TrendsAI Sharpe": 1.82
+    },
+    {
+        "Symbol": "UBER",
+        "Name": "Uber Technologies Inc",
+        "Market Cap": "145.8B",
+        "Start Date": "2022-01-03",
+        "End Date": "2024-09-10",
+        "TrendsAI Returns": "+90.68%",
+        "Buy & Hold Returns": "+57.49%",
+        "Difference": "+33.20%",
+        "TrendsAI Sharpe": 1.13
+    },
+
+    {
+        "Symbol": "AMZN",
+        "Name": "Amazon.com Inc",
+        "Market Cap": "1825.3B",
+        "Start Date": "2022-01-03",
+        "End Date": "2024-09-10",
+        "TrendsAI Returns": "+37.28%",
+        "Buy & Hold Returns": "+5.57%",
+        "Difference": "+31.70%",
+        "TrendsAI Sharpe": 0.74
+    },
+
+    {
+        "Symbol": "JPM",
+        "Name": "JP Morgan Chase & Company",
+        "Market Cap": "622.6B",
+        "Start Date": "2022-01-03",
+        "End Date": "2024-09-10",
+        "TrendsAI Returns": "+41.47%",
+        "Buy & Hold Returns": "+37.70%",
+        "Difference": "+3.76%",
+        "TrendsAI Sharpe": 1.26
+    },
+
+    {
+        "Symbol": "GOOGL",
+        "Name": "Alphabet Cl A",
+        "Market Cap": "1837.8B",
+        "Start Date": "2022-01-03",
+        "End Date": "2024-09-10",
+        "TrendsAI Returns": "+21.63%",
+        "Buy & Hold Returns": "+3.83%",
+        "Difference": "+17.80%",
+        "TrendsAI Sharpe": 0.56
+    }
+]

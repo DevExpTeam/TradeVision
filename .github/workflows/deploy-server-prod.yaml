@@ -1,0 +1,64 @@
+name: DeployServerProd
+
+on:
+  workflow_call:
+    secrets:
+      HEROKU_API_KEY:
+        required: true
+
+jobs:
+    build:
+      runs-on: ubuntu-latest
+      env:
+        SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+        SUPABASE_ANON_KEY: ${{ secrets.SUPABASE_ANON_KEY }}
+      steps:
+      - uses: actions/checkout@v3
+      - name: Install Heroku CLI
+        run: |
+          curl https://cli-assets.heroku.com/install-ubuntu.sh | sh
+      - name: Install Dependencies
+        run: |
+          set -e
+          MAX_RETRIES=3
+          RETRY_COUNT=0
+          SUCCESS=0
+          while [ $RETRY_COUNT -lt $MAX_RETRIES ]; do
+            yarn install --frozen-lockfile && SUCCESS=1 && break || RETRY_COUNT=$((RETRY_COUNT+1))
+            echo "Retrying yarn install... Attempt #$RETRY_COUNT"
+            sleep 5
+          done
+          if [ $SUCCESS -ne 1 ]; then
+            echo "yarn install failed after $MAX_RETRIES attempts."
+            exit 1
+          fi
+      - name: Try build server
+        run: yarn build:server
+      - name: Get current timestamp
+        id: timestamp
+        run: echo "timestamp=$(date +%Y-%m-%d_%H-%M-%S)" >> $GITHUB_OUTPUT
+      # - name: Backup of prod DB
+      #   uses: tj-actions/pg-dump@v3
+      #   with:
+      #     database_url: ${{ secrets.PRODUCTION_DB_URL }}
+      #     postgresql_version: '15'
+      #     path: 'backup.sql'
+      #     options: '--quote-all-identifiers --schema public --schema heroku_ext --clean --if-exists --no-owner --no-privileges'
+      # - name: Archive files
+      #   run: |
+      #     zip -r '${{steps.timestamp.outputs.timestamp}}_prod.zip' backup.sql
+      # - name: Upload backup to Storage
+      #   uses: status-base/upload-file-to-supabase-storage@v1.0.2
+      #   with:
+      #     file_path: '${{steps.timestamp.outputs.timestamp}}_prod.zip'
+      #     bucket: backups
+      #     cache_control: 3600
+      #     content_type: application/sql
+      #     upsert: false
+      - run: mv apps/server/Dockerfile ./Dockerfile
+      - uses: akhileshns/heroku-deploy@v3.12.12
+        with:
+          heroku_api_key: ${{secrets.HEROKU_API_KEY}}
+          heroku_app_name: optionswatch-node
+          heroku_email: jeffrey.tang09+1@gmail.com
+          usedocker: true

@@ -1,0 +1,8 @@
+{
+    "projects": {
+        "prod": "optionswatch-379202",
+        "staging": "optionswatch-staging",
+        "sandbox": "optionswatch-sandbox",
+        "local": "optionswatch-local"
+    }
+}
