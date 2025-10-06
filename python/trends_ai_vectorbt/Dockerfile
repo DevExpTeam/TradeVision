@@ -69,7 +69,7 @@ RUN pip install --quiet --no-cache-dir \
     'python-dotenv==1.0.1'
 
 RUN pip install --quiet --no-cache-dir --no-deps 'universal-portfolios'
-RUN pip install --quiet --no-cache-dir -U "vectorbtpro[base] @ git+https://<token>@github.com/polakowo/vectorbt.pro.git"
+RUN pip install --quiet --no-cache-dir -U "vectorbtpro[base] @ git+https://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@github.com/polakowo/vectorbt.pro.git"
 COPY ./src src
 
 # VERSION A0
